@@ -126,4 +126,6 @@ The results indicate that the model learned useful patterns for classifying the 
 **Computer Vision Project Team**
 
 **Training Program:** Computer Vision for Developers – SDAIA Academy
-https://github.com/SDAIAAcademy
+## SDAIA Academy
+
+[Visit SDAIA Academy on GitHub](https://github.com/SDAIAAcademy)
