@@ -4,7 +4,7 @@
 
 This project focuses on building an image classification model using Computer Vision and Deep Learning techniques.
 
-The model is designed to recognize and classify hand gesture images into three categories:
+The model is designed to recognize and classify hand gestures into three categories:
 
 - Paper
 - Rock
@@ -15,12 +15,10 @@ The model is designed to recognize and classify hand gesture images into three c
 This project was developed as part of the **Computer Vision for Developers** training program.
 
 - **Academy:** [SDAIA Academy](https://sdaia-computervision.vercel.app/index.html)
-- **Organization:** [Saudi Data and AI Authority (SDAIA)](https://sdaia-computervision.vercel.app/assets/sdaia_white.png)
+- **Organization:** Saudi Data and AI Authority (SDAIA)
 - **Course:** Computer Vision for Developers
 - **Instructor:** Musa Ibn Rashid
 - **Project Assignment:** Train a Vision Model on a Kaggle Dataset
-
-The project applies Computer Vision and Deep Learning techniques to build, train, evaluate, and test an image classification model.
 
 ## Project Objectives
 
@@ -30,6 +28,16 @@ The project applies Computer Vision and Deep Learning techniques to build, train
 - Test the trained model using new images.
 - Save the trained model for future use.
 
+## Dataset
+
+The project uses the **Rock Paper Scissors** dataset from Kaggle.
+
+- **Dataset Source:** [Kaggle – Rock Paper Scissors](https://www.kaggle.com/datasets/frtgnn/rock-paper-scissor)
+- **Classes:** Paper, Rock, and Scissors.
+- **Training Images:** 2,520 images.
+- **Testing Images:** 372 images.
+- **Training/Validation Split:** 80% training and 20% validation.
+
 ## Technologies Used
 
 - Python
@@ -37,27 +45,59 @@ The project applies Computer Vision and Deep Learning techniques to build, train
 - NumPy
 - Matplotlib
 - Scikit-learn
+- Seaborn
 - Google Colab
 - GitHub
 
+## Model Architecture & Training
+
+A Convolutional Neural Network (CNN) was developed to classify the three hand gesture categories.
+
+The model includes:
+
+- Convolutional layers for feature extraction.
+- Max Pooling layers for dimensionality reduction.
+- Data Augmentation to increase image diversity.
+- Global Average Pooling.
+- Dense layers for classification.
+- Dropout to help reduce overfitting.
+
+**Training Configuration:**
+
+- Image Size: 128 × 128
+- Optimizer: Adam
+- Learning Rate: 0.0005
+- Batch Size: 32
+- Epochs: 15
+- Loss Function: Sparse Categorical Crossentropy
+
 ## Model Performance
 
-The model was evaluated on 372 test images.
+The final model was evaluated on an independent test dataset containing 372 images.
 
-| Metric | Score |
-|---|---:|
-| Accuracy | 80% |
-| Macro Precision | 83% |
-| Macro Recall | 80% |
-| Macro F1-score | 80% |
+| Metric | Before Training | After Training |
+|---|---:|---:|
+| Test Loss | 1.0992 | 0.4825 |
+| Test Accuracy | 33.33% | 80.11% |
+| Macro Precision | 0.11 | 0.84 |
+| Macro Recall | 0.33 | 0.80 |
+| Macro F1-score | 0.17 | 0.79 |
 
 ### Classification Report
 
 | Class | Precision | Recall | F1-score |
 |---|---:|---:|---:|
-| Paper | 0.71 | 0.98 | 0.82 |
-| Rock | 0.99 | 0.73 | 0.84 |
-| Scissors | 0.80 | 0.70 | 0.75 |
+| Paper | 1.00 | 0.57 | 0.73 |
+| Rock | 0.81 | 1.00 | 0.90 |
+| Scissors | 0.70 | 0.83 | 0.76 |
+
+### Results Interpretation
+
+The model achieved **80.11% test accuracy** and a **0.79 macro F1-score** after training.
+
+The model performed best on Rock images, achieving a recall of 1.00. However, it showed difficulty distinguishing some Paper and Scissors images.
+
+The results indicate that the model learned useful patterns for classifying the three hand gestures, while further improvements may help enhance its ability to generalize to unseen images.
 
 ## Project Files
 
@@ -66,22 +106,23 @@ The model was evaluated on 372 test images.
 
 ## How to Run
 
-1. Open the notebook in Google Colab.
-2. Upload the required image dataset.
-3. Run the notebook cells.
-4. Load the trained model.
-5. Test predictions using new images.
+1. Open the Jupyter Notebook in Google Colab.
+2. Upload or connect the required dataset.
+3. Run the notebook cells in order.
+4. Train and evaluate the model.
+5. Upload a new image to test the model's prediction.
 
-## Results
+## Team Members
 
-The model successfully classifies hand gestures into Paper, Rock, and Scissors categories, achieving 80% accuracy on the test set.
+- **Mashael Mohammed**
+- **Asma Abdulrahman Al-Manea**
 
-The project demonstrates the application of deep learning techniques in image classification and computer vision.
+## Instructor
+
+**Musa Ibn Rashid**
 
 ## Author
 
-**Asma Abdulrahman Al-Manea**
-
-Computer Vision Project
+**Computer Vision Project Team**
 
 **Training Program:** Computer Vision for Developers – SDAIA Academy
